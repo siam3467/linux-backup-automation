@@ -1,0 +1,11 @@
+======================================
+       LINUX BACKUP REPORT
+======================================
+Date: Mon Dec 14 03:47:12 PM UTC 2026
+Backup: backup_20261214_154712.tar.gz
+Size: 4.0K
+Source: /home/siam/AllLinuxProject/linux-backup-automation/source
+Status: SUCCESS
+Checksum: SHA256 generated
+======================================
+
